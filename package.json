@@ -1,7 +1,7 @@
 {
   "name": "react-tailwind-template-for-vibe-coding",
   "private": true,
-  "version": "0.0.0",
+  "version": "0.2.0",
   "type": "module",
   "packageManager": "pnpm@9.15.2",
   "scripts": {
@@ -12,7 +12,8 @@
     "tauri": "tauri",
     "tauri:dev": "tauri dev",
     "tauri:build": "tauri build",
-    "update:providers": "node scripts/sync-providers.mjs"
+    "update:providers": "node scripts/sync-providers.mjs",
+    "changelog:preview": "node scripts/generate-changelog.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.1.1",
@@ -67,7 +68,7 @@
     "localforage": "^1.10.0",
     "lucide-react": "^0.525.0",
     "mermaid": "^11.12.1",
-    "mind-elixir": "5.15.0",
+    "mind-elixir": "6.0.3",
     "next-themes": "^0.4.6",
     "pdfjs-dist": "^5.3.93",
     "qrcode": "^1.5.4",
